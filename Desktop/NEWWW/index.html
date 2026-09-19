@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday, Ridhima ji</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sprinkles" aria-hidden="true"></div>
+  <div class="watermark" aria-hidden="true"></div>
+  <div class="confetti" aria-hidden="true"></div>
+  <div class="corner-floral corner-floral--tl" aria-hidden="true">✿</div>
+  <div class="corner-floral corner-floral--br" aria-hidden="true">✿</div>
+  <main>
+    <section class="screen active" id="gift-screen">
+      <div class="wish-pill">♥ &nbsp; A GIFT IS WAITING</div>
+      <h1 class="title-hero">Happy Birthday, Ridhima</h1>
+      <p class="subtitle">Ridhima ji, someone made you something ♡</p>
+      <div class="pixel-mascot" aria-hidden="true"></div>
+      <button class="pink-button pink-button--lg" id="open-gift" type="button">🎁 &nbsp; OPEN YOUR GIFT</button>
+    </section>
+
+    <section class="screen" id="surprise-screen">
+      <div class="wish-pill">♥ &nbsp; A BIRTHDAY SURPRISE</div>
+      <h1 class="title-lowercase">a little something for you</h1>
+      <p class="subtitle">happy birthday, Ridhima ji ♡</p>
+      <div class="surprise-visual">
+        <div class="cat-float" aria-hidden="true"></div>
+        <button class="mail-envelope" id="open-seal" type="button" aria-label="Tap the seal to open">
+          <span class="mail-envelope__body"></span>
+          <span class="mail-envelope__flap"></span>
+          <span class="mail-envelope__seal">♥</span>
+        </button>
+        <span class="envelope-shadow" aria-hidden="true"></span>
+      </div>
+      <p class="hint">TAP THE SEAL TO OPEN &nbsp; ✿</p>
+      <div class="dots dots--flow"><i class="on"></i><i></i><i></i></div>
+    </section>
+
+    <section class="screen" id="cake-screen">
+      <div class="wish-pill">♥ &nbsp; MAKE A WISH</div>
+      <h1 class="title-lowercase">light the candles</h1>
+      <div class="cake" id="birthday-cake" role="button" tabindex="0" aria-label="Birthday cake">
+        <div class="candles">
+          <button class="candle" type="button" aria-label="Toggle candle 1"><i></i></button>
+          <button class="candle" type="button" aria-label="Toggle candle 2"><i></i></button>
+          <button class="candle" type="button" aria-label="Toggle candle 3"><i></i></button>
+        </div>
+        <div class="cake-tier top"><b></b><b></b><b></b></div>
+        <div class="cake-tier middle"><b></b><b></b><b></b></div>
+        <div class="cake-tier base"><b></b><b></b><b></b><b></b></div>
+        <div class="plate"></div>
+      </div>
+      <div class="candle-controls">
+        <button type="button" data-candle="0">✧ &nbsp; CANDLE 1</button>
+        <button type="button" data-candle="1">✧ &nbsp; CANDLE 2</button>
+        <button type="button" data-candle="2">✧ &nbsp; CANDLE 3</button>
+      </div>
+      <p class="cake-hint-text" id="cake-hint">tap each candle to light it up</p>
+      <div class="dots dots--flow"><i></i><i class="on"></i><i></i></div>
+    </section>
+
+    <section class="screen" id="wish-made-screen">
+      <div class="wish-pill">♥ &nbsp; MAKE A WISH</div>
+      <h1 class="title-lowercase">wish made ♡</h1>
+      <div class="cake cake--cut is-revealed">
+        <div class="candles">
+          <button class="candle lit" type="button" tabindex="-1" aria-hidden="true"><i></i></button>
+          <button class="candle lit" type="button" tabindex="-1" aria-hidden="true"><i></i></button>
+          <button class="candle lit" type="button" tabindex="-1" aria-hidden="true"><i></i></button>
+        </div>
+        <div class="cake-cut">
+          <div class="cake-half">
+            <div class="cake-tier top"><b></b><b></b></div>
+            <div class="cake-tier middle"><b></b><b></b></div>
+            <div class="cake-tier base"><b></b><b></b></div>
+          </div>
+          <div class="cake-half">
+            <div class="cake-tier top"><b></b><b></b></div>
+            <div class="cake-tier middle"><b></b><b></b></div>
+            <div class="cake-tier base"><b></b><b></b></div>
+          </div>
+        </div>
+        <div class="plate"></div>
+      </div>
+      <p class="script script--serif"><em>may every single one of them come true this year.</em></p>
+    </section>
+
+    <section class="screen" id="wish-screen">
+      <div class="card-stack">
+        <span class="card-deco card-deco--float-tl" aria-hidden="true">✿</span>
+        <span class="card-deco card-deco--float-tr" aria-hidden="true">✿</span>
+        <article class="birthday-card">
+          <div class="medallion medallion--pixel" aria-hidden="true"></div>
+          <div class="wish-pill wish-pill--inset">♥ &nbsp; A LITTLE BIRTHDAY WISH ♡</div>
+          <h1 class="title-card">Happy Birthday, Ridhima</h1>
+          <div class="divider"><span></span><i>✿</i><span></span></div>
+        <p class="message">Today is yours. A whole little garden of wishes — for every laugh we’ve shared, every silly moment, and every reason you make the world brighter. Pause for a beat, and let me say it properly.</p>
+        <audio id="birthday-song" preload="metadata">
+          <source src="audio/good-luck-charm.mp3" type="audio/mpeg" />
+          <source src="audio/good-luck-charm.m4a" type="audio/mp4" />
+        </audio>
+        <div class="player">
+          <div class="album-art album-art--song">Good<br />Luck<br /><span>♪</span></div>
+          <div class="track">
+            <b>Good Luck Charm</b>
+            <small>KS MAKHAN</small>
+            <div class="progress" role="slider" aria-label="Song progress" tabindex="0"><i></i></div>
+            <em><span id="track-elapsed">0:00</span> <span id="track-duration">0:00</span></em>
+          </div>
+          <button class="play" type="button" aria-label="Play Good Luck Charm" aria-pressed="false">▶</button>
+        </div>
+          <p class="player-note">press play — i picked Good Luck Charm because it always reminds me of you.</p>
+        </article>
+        <span class="card-deco card-deco--float-br" aria-hidden="true">✿</span>
+      </div>
+      <button class="pink-button pink-button--cta" id="album-next" type="button">SEE OUR ALBUM&nbsp; →</button>
+    </section>
+
+    <section class="screen" id="album-screen">
+      <div class="wish-pill">♥ &nbsp; OUR ALBUM</div>
+      <h1 class="title-lowercase">our little album</h1>
+      <p class="album-sub">a few of my favourite moments with you ♡</p>
+      <div class="polaroid-wrap">
+        <button class="nav-arrow" id="album-prev" type="button" aria-label="Previous memory">‹</button>
+        <figure class="polaroid">
+          <span class="polaroid-tape"></span>
+          <span class="polaroid-flower polaroid-flower--tl">✿</span>
+          <span class="polaroid-flower polaroid-flower--br">✿</span>
+          <div class="polaroid-photo" data-index="0"></div>
+          <figcaption>
+            <small class="memory-label">MEMORY 01 / 03</small>
+            <p class="memory-caption">the way you smile in every photo — i hope you know it lights up the room.</p>
+          </figcaption>
+        </figure>
+        <button class="nav-arrow" id="album-next-slide" type="button" aria-label="Next memory">›</button>
+      </div>
+      <button class="pink-button" id="to-wishes" type="button">PICK A WISH&nbsp; →</button>
+    </section>
+
+    <section class="screen" id="wishes-screen">
+      <div class="wish-pill">♥ &nbsp; THREE WISHES</div>
+      <h1 class="title-lowercase title-bouquet">a tiny bouquet of birthday wishes</h1>
+      <p class="album-sub">pick each flower — there’s a little wish inside ♡</p>
+      <div class="bouquet-stage">
+        <div class="cards cards--wishes">
+          <button class="card pick" type="button" data-wish="0">
+            <svg class="flower-art" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="14" fill="#f5aac8"/><circle cx="40" cy="22" r="12" fill="#f8bdd4"/><circle cx="54" cy="32" r="12" fill="#f8bdd4"/><circle cx="50" cy="50" r="12" fill="#f8bdd4"/><circle cx="30" cy="50" r="12" fill="#f8bdd4"/><circle cx="26" cy="32" r="12" fill="#f8bdd4"/></svg>
+            <span class="pick-label">PICK ME</span>
+          </button>
+          <button class="card pick" type="button" data-wish="1">
+            <svg class="flower-art" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="38" r="16" fill="#ffd4a8"/><ellipse cx="40" cy="24" rx="14" ry="12" fill="#ffe0bc"/><ellipse cx="56" cy="36" rx="12" ry="14" fill="#ffe0bc"/><ellipse cx="48" cy="54" rx="14" ry="12" fill="#ffe0bc"/><ellipse cx="32" cy="54" rx="14" ry="12" fill="#ffe0bc"/><ellipse cx="24" cy="36" rx="12" ry="14" fill="#ffe0bc"/></svg>
+            <span class="pick-label">PICK ME</span>
+          </button>
+          <button class="card pick" type="button" data-wish="2">
+            <svg class="flower-art" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="10" fill="#c9b6ff"/><ellipse cx="40" cy="22" rx="8" ry="14" fill="#ddd0ff"/><ellipse cx="56" cy="34" rx="8" ry="14" fill="#ddd0ff" transform="rotate(72 40 40)"/><ellipse cx="48" cy="56" rx="8" ry="14" fill="#ddd0ff" transform="rotate(144 40 40)"/><ellipse cx="32" cy="56" rx="8" ry="14" fill="#ddd0ff" transform="rotate(216 40 40)"/><ellipse cx="24" cy="34" rx="8" ry="14" fill="#ddd0ff" transform="rotate(288 40 40)"/></svg>
+            <span class="pick-label">PICK ME</span>
+          </button>
+        </div>
+        <div class="wish-bowl" aria-hidden="true"><span class="wish-bowl__rim"></span></div>
+      </div>
+      <button class="pink-button hidden" id="to-letter-intro" type="button">READ MY LETTER&nbsp; →</button>
+      <div class="dots"><i></i><i class="on"></i><i></i></div>
+    </section>
+
+    <section class="screen" id="letter-intro-screen">
+      <article class="birthday-card birthday-card--letter">
+        <span class="card-deco card-deco--tl">✿</span>
+        <span class="card-deco card-deco--tr">✿</span>
+        <span class="card-deco card-deco--br">✿</span>
+        <div class="medallion medallion--cat" aria-hidden="true"></div>
+        <h1 class="title-lowercase">happy birthday, Ridhima ji ♡</h1>
+        <p class="message message--letter">thank you for being you — for the patience, the late-night talks, the silly inside jokes. i hope today feels as gentle and special as you’ve always made my days feel.</p>
+        <button class="pink-button pink-button--in-card" id="open-letter" type="button">READ MY LETTER&nbsp; →</button>
+      </article>
+    </section>
+
+    <section class="screen final-screen" id="final-screen">
+      <div class="wish-pill">💌 &nbsp; A BIRTHDAY LETTER</div>
+      <article class="letter-sheet">
+        <span class="card-deco card-deco--tl">✿</span>
+        <span class="card-deco card-deco--tr">✿</span>
+        <span class="card-deco card-deco--br">✿</span>
+        <div class="medallion medallion--pixel" aria-hidden="true"></div>
+        <p class="letter-kicker">✧ &nbsp; A LETTER, JUST FOR YOU &nbsp; ✧</p>
+        <h2 class="letter-greeting">Dear Ridhima ji,</h2>
+        <div class="letter-body">
+          <p>Ridhima ji, I hope today feels like a warm hug from the universe — soft, bright, and a little bit magical. You deserve every sweet moment, every laugh that makes your cheeks hurt, and every quiet second that reminds you how deeply you matter.</p>
+          <p>Thank you for the way you show up: curious, kind, and wonderfully you. I’m grateful for every memory we’ve stitched together and excited for all the ones still waiting around the corner.</p>
+          <p>So blow out the candles, make the wish, and let this year be your gentlest adventure yet.</p>
+        </div>
+        <p class="letter-sign">♥ with all my love,</p>
+        <p class="letter-from">— YOUR FRIEND</p>
+      </article>
+      <p class="letter-footer">WITH LOVE — YOUR FRIEND</p>
+      <button class="pink-button" id="restart" type="button">↺ &nbsp; START AGAIN</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
